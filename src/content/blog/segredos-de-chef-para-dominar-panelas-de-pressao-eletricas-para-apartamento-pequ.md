@@ -2,7 +2,7 @@
 title: "Segredos de chef para dominar Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções de tempo"
 description: "Segredos de chef para dominar Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções de tempo"
 pubDate: "2026-12-26"
-heroImage: "/images/segredos-de-chef-para-dominar-panelas-de-pressao-eletricas-para-apartamento-pequ.jpg"
+heroImage: "https://images.pexels.com/photos/6050308/pexels-photo-6050308.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica pressão"
   - "cozinhar rápido apartamento pequeno"

@@ -2,7 +2,7 @@
 title: "Testamos a fundo: Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções de espaço"
 description: "Testamos a fundo: Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções de espaço"
 pubDate: "2026-12-26"
-heroImage: "/images/testamos-a-fundo-panelas-de-pressao-eletricas-para-apartamento-pequeno-problemas.jpg"
+heroImage: "https://images.pexels.com/photos/4009900/pexels-photo-4009900.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas-de-pressão-eletricas"
   - "economia-de-espaço-em-cozinha"

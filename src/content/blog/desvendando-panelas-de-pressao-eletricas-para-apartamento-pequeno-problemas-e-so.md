@@ -2,7 +2,7 @@
 title: "Desvendando Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções de vedação e pressão"
 description: "Desvendando Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções de vedação e pressão"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-panelas-de-pressao-eletricas-para-apartamento-pequeno-problemas-e-so.jpg"
+heroImage: "https://images.pexels.com/photos/36698397/pexels-photo-36698397.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "desvendando"
   - "panelas"

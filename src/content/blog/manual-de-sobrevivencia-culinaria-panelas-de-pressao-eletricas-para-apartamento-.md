@@ -2,7 +2,7 @@
 title: "Manual de sobrevivência culinária: Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções"
 description: "Manual de sobrevivência culinária: Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções"
 pubDate: "2026-12-26"
-heroImage: "/images/manual-de-sobrevivencia-culinaria-panelas-de-pressao-eletricas-para-apartamento-.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica pressão"
   - "cozinha apartamento pequeno"

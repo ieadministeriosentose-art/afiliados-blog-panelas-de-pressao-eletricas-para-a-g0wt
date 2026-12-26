@@ -2,7 +2,7 @@
 title: "Como evitar acidentes com Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções comuns"
 description: "Como evitar acidentes com Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções comuns"
 pubDate: "2026-12-26"
-heroImage: "/images/como-evitar-acidentes-com-panelas-de-pressao-eletricas-para-apartamento-pequeno-.jpg"
+heroImage: "https://images.pexels.com/photos/37428839/pexels-photo-37428839.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha"
   - "segurança doméstica"

@@ -2,7 +2,7 @@
 title: "Descubra como resolver os maiores perrengues ao usar Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções"
 description: "Descubra como resolver os maiores perrengues ao usar Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-como-resolver-os-maiores-perrengues-ao-usar-panelas-de-pressao-eletrica.jpg"
+heroImage: "https://images.pexels.com/photos/20164647/pexels-photo-20164647.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas Elétricas de Pressão"
   - "Cozinhar em Apartamento Pequeno"

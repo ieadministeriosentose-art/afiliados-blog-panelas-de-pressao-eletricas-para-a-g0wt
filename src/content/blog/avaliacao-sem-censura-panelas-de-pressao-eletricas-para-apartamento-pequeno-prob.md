@@ -2,7 +2,7 @@
 title: "Avaliação sem censura: Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções cotidianas"
 description: "Avaliação sem censura: Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções cotidianas"
 pubDate: "2026-12-26"
-heroImage: "/images/avaliacao-sem-censura-panelas-de-pressao-eletricas-para-apartamento-pequeno-prob.jpg"
+heroImage: "https://images.pexels.com/photos/7699403/pexels-photo-7699403.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "cozinhar em apartamentos pequenos"

@@ -2,7 +2,7 @@
 title: "Guia de troubleshooting para Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções técnicas"
 description: "Guia de troubleshooting para Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções técnicas"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-troubleshooting-para-panelas-de-pressao-eletricas-para-apartamento-peque.jpg"
+heroImage: "https://images.pexels.com/photos/37174863/pexels-photo-37174863.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "cozimento rápido"

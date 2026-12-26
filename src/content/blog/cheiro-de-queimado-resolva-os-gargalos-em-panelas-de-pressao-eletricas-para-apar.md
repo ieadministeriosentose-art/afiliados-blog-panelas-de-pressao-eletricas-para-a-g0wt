@@ -2,7 +2,7 @@
 title: "Cheiro de queimado? Resolva os gargalos em Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções"
 description: "Cheiro de queimado? Resolva os gargalos em Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções"
 pubDate: "2026-12-26"
-heroImage: "/images/cheiro-de-queimado-resolva-os-gargalos-em-panelas-de-pressao-eletricas-para-apar.jpg"
+heroImage: "https://images.pexels.com/photos/34734504/pexels-photo-34734504.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétricas"
   - "apartamento pequeno"

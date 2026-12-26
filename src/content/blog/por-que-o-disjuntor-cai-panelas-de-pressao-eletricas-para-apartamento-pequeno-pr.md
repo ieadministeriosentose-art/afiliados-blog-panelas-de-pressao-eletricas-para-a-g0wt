@@ -2,7 +2,7 @@
 title: "Por que o disjuntor cai? Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções elétricas"
 description: "Por que o disjuntor cai? Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções elétricas"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-o-disjuntor-cai-panelas-de-pressao-eletricas-para-apartamento-pequeno-pr.jpg"
+heroImage: "https://images.pexels.com/photos/38171184/pexels-photo-38171184.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "disjuntor"

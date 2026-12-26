@@ -2,7 +2,7 @@
 title: "Erros fatais ao manusear Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções no dia a dia"
 description: "Erros fatais ao manusear Panelas de Pressão Elétricas para Apartamento Pequeno problemas e soluções no dia a dia"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-fatais-ao-manusear-panelas-de-pressao-eletricas-para-apartamento-pequeno-p.jpg"
+heroImage: "https://images.pexels.com/photos/18071812/pexels-photo-18071812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "pressão"
