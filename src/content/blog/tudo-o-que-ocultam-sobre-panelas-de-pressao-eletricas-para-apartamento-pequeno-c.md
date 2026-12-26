@@ -2,7 +2,7 @@
 title: "Tudo o que ocultam sobre Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 description: "Tudo o que ocultam sobre Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-ocultam-sobre-panelas-de-pressao-eletricas-para-apartamento-pequeno-c.jpg"
+heroImage: "https://images.pexels.com/photos/20472724/pexels-photo-20472724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica de pressão"
   - "dicas para cozinhar em apartamento pequeno"

@@ -2,7 +2,7 @@
 title: "Descubra como Panelas de Pressão Elétricas para Apartamento Pequeno como escolher sem Erros"
 description: "Descubra como Panelas de Pressão Elétricas para Apartamento Pequeno como escolher sem Erros"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-como-panelas-de-pressao-eletricas-para-apartamento-pequeno-como-escolhe.jpg"
+heroImage: "https://images.pexels.com/photos/41793458/pexels-photo-41793458.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela-de-pressao-eletrica"
   - "cozinha-pequena"

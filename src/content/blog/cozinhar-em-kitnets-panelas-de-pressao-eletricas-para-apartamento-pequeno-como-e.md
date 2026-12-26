@@ -2,7 +2,7 @@
 title: "Cozinhar em kitnets: Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 description: "Cozinhar em kitnets: Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/cozinhar-em-kitnets-panelas-de-pressao-eletricas-para-apartamento-pequeno-como-e.jpg"
+heroImage: "https://images.pexels.com/photos/36098090/pexels-photo-36098090.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas elétricas"
   - "cozinhar kitnets"

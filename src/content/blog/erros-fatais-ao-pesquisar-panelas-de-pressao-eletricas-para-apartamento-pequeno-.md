@@ -2,7 +2,7 @@
 title: "Erros fatais ao pesquisar Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 description: "Erros fatais ao pesquisar Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/erros-fatais-ao-pesquisar-panelas-de-pressao-eletricas-para-apartamento-pequeno-.jpg"
+heroImage: "https://images.pexels.com/photos/15119073/pexels-photo-15119073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela-de-pressao-eletrica"
   - "cozinha-apartamento-pequeno"

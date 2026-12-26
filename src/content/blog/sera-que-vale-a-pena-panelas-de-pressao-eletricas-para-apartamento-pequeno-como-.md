@@ -2,7 +2,7 @@
 title: "Será que vale a pena? Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 description: "Será que vale a pena? Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-vale-a-pena-panelas-de-pressao-eletricas-para-apartamento-pequeno-como-.jpg"
+heroImage: "https://images.pexels.com/photos/15112756/pexels-photo-15112756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "sera"
   - "vale"

@@ -2,7 +2,7 @@
 title: "Mitos desvendados sobre Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 description: "Mitos desvendados sobre Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-desvendados-sobre-panelas-de-pressao-eletricas-para-apartamento-pequeno-co.jpg"
+heroImage: "https://images.pexels.com/photos/18071812/pexels-photo-18071812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "pressão"

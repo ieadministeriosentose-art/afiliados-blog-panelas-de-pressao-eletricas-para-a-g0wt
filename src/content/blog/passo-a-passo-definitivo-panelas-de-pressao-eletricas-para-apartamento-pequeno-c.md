@@ -2,7 +2,7 @@
 title: "Passo a passo definitivo: Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 description: "Passo a passo definitivo: Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-definitivo-panelas-de-pressao-eletricas-para-apartamento-pequeno-c.jpg"
+heroImage: "https://images.pexels.com/photos/89235/pexels-photo-89235.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "pressão"

@@ -2,7 +2,7 @@
 title: "Checklist infalível para Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 description: "Checklist infalível para Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-infalivel-para-panelas-de-pressao-eletricas-para-apartamento-pequeno-c.jpg"
+heroImage: "https://images.pexels.com/photos/19781592/pexels-photo-19781592.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "pressão"

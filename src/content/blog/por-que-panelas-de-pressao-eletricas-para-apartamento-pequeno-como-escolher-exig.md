@@ -2,7 +2,7 @@
 title: "Por que Panelas de Pressão Elétricas para Apartamento Pequeno como escolher exige atenção ao tamanho?"
 description: "Por que Panelas de Pressão Elétricas para Apartamento Pequeno como escolher exige atenção ao tamanho?"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-panelas-de-pressao-eletricas-para-apartamento-pequeno-como-escolher-exig.jpg"
+heroImage: "https://images.pexels.com/photos/15119073/pexels-photo-15119073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "apartamento pequeno"

@@ -2,7 +2,7 @@
 title: "Análise crítica: Panelas de Pressão Elétricas para Apartamento Pequeno como escolher com inteligência"
 description: "Análise crítica: Panelas de Pressão Elétricas para Apartamento Pequeno como escolher com inteligência"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-critica-panelas-de-pressao-eletricas-para-apartamento-pequeno-como-escol.jpg"
+heroImage: "https://images.pexels.com/photos/7947954/pexels-photo-7947954.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas Elétricas"
   - "Cozinha Pequena"

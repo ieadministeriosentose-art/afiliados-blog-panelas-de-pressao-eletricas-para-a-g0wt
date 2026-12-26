@@ -2,7 +2,7 @@
 title: "Guia de bolso: Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 description: "Guia de bolso: Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-bolso-panelas-de-pressao-eletricas-para-apartamento-pequeno-como-escolhe.jpg"
+heroImage: "https://images.pexels.com/photos/18071861/pexels-photo-18071861.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas elétricas"
   - "Pressão"

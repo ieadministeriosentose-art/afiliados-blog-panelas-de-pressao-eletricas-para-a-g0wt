@@ -2,7 +2,7 @@
 title: "Reformule sua rotina com Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 description: "Reformule sua rotina com Panelas de Pressão Elétricas para Apartamento Pequeno como escolher"
 pubDate: "2026-12-26"
-heroImage: "/images/reformule-sua-rotina-com-panelas-de-pressao-eletricas-para-apartamento-pequeno-c.jpg"
+heroImage: "https://images.pexels.com/photos/28054208/pexels-photo-28054208.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha inteligente"
   - "panelas elétricas"
