@@ -2,7 +2,7 @@
 title: "Segredos de especialistas para prolongar a vida útil e a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Segredos de especialistas para prolongar a vida útil e a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/segredos-de-especialistas-para-prolongar-a-vida-util-e-a-manutencao-de-panelas-d.jpg"
+heroImage: "https://images.pexels.com/photos/31725400/pexels-photo-31725400.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétricas"
   - "manutenção de equipamentos para cozinha"

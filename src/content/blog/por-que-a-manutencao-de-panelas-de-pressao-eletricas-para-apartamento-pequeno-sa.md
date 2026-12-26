@@ -2,7 +2,7 @@
 title: "Por que a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno salva seu espaço e seu bolso"
 description: "Por que a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno salva seu espaço e seu bolso"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-a-manutencao-de-panelas-de-pressao-eletricas-para-apartamento-pequeno-sa.jpg"
+heroImage: "https://images.pexels.com/photos/18071861/pexels-photo-18071861.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétricas para apartamentos pequenos"
   - "economia com equipamento culinário"

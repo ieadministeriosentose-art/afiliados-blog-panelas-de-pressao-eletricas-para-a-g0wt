@@ -2,7 +2,7 @@
 title: "Tudo o que você precisa saber sobre a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno hoje"
 description: "Tudo o que você precisa saber sobre a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno hoje"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-precisa-saber-sobre-a-manutencao-de-panelas-de-pressao-eletricas.jpg"
+heroImage: "https://images.pexels.com/photos/32391502/pexels-photo-32391502.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétricas"
   - "manutenção de equipamentos domésticos"

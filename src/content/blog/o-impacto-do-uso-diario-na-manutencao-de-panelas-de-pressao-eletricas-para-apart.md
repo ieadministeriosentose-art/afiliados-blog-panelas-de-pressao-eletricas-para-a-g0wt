@@ -2,7 +2,7 @@
 title: "O impacto do uso diário na manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "O impacto do uso diário na manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/o-impacto-do-uso-diario-na-manutencao-de-panelas-de-pressao-eletricas-para-apart.jpg"
+heroImage: "https://images.pexels.com/photos/41253563/pexels-photo-41253563.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétrica"
   - "manutenção de utensílios domésticos"

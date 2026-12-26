@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno revelados"
 description: "Mitos e verdades sobre a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno revelados"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-a-manutencao-de-panelas-de-pressao-eletricas-para-apartam.jpg"
+heroImage: "https://images.pexels.com/photos/31869841/pexels-photo-31869841.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica compacta"
   - "manutenção de utensílios cozinha pequena"

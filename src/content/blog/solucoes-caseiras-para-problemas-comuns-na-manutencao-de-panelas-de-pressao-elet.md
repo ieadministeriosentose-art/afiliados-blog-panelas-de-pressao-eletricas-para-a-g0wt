@@ -2,7 +2,7 @@
 title: "Soluções caseiras para problemas comuns na manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Soluções caseiras para problemas comuns na manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/solucoes-caseiras-para-problemas-comuns-na-manutencao-de-panelas-de-pressao-elet.jpg"
+heroImage: "https://images.pexels.com/photos/40645012/pexels-photo-40645012.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas de pressão elétricas"
   - "manutenção em apartamentos pequenos"

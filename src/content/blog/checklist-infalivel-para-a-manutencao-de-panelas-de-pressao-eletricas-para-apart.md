@@ -2,7 +2,7 @@
 title: "Checklist infalível para a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno de alta performance"
 description: "Checklist infalível para a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno de alta performance"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-infalivel-para-a-manutencao-de-panelas-de-pressao-eletricas-para-apart.jpg"
+heroImage: "https://images.pexels.com/photos/28054208/pexels-photo-28054208.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas de pressão elétrica para apartamento pequeno"
   - "manutenção de panelas de pressão elétricas"

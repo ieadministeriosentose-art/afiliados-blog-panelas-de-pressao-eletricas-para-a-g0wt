@@ -2,7 +2,7 @@
 title: "Recupere o desempenho ideal com esta rotina de manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Recupere o desempenho ideal com esta rotina de manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/recupere-o-desempenho-ideal-com-esta-rotina-de-manutencao-de-panelas-de-pressao-.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétricas"
   - "dicas para limpeza"

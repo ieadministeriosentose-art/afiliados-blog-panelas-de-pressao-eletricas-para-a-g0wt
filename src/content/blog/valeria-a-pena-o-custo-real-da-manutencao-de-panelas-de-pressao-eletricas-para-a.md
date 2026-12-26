@@ -2,7 +2,7 @@
 title: "Valeria a pena? O custo real da manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Valeria a pena? O custo real da manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/valeria-a-pena-o-custo-real-da-manutencao-de-panelas-de-pressao-eletricas-para-a.jpg"
+heroImage: "https://images.pexels.com/photos/7243331/pexels-photo-7243331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas Elétricas"
   - "Manutenção De Cozinha"

@@ -2,7 +2,7 @@
 title: "Análise profunda: os desafios ocultos na manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Análise profunda: os desafios ocultos na manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-profunda-os-desafios-ocultos-na-manutencao-de-panelas-de-pressao-eletric.jpg"
+heroImage: "https://images.pexels.com/photos/34054501/pexels-photo-34054501.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão"
   - "cozinha pequena"

@@ -2,7 +2,7 @@
 title: "Desvendando o manual: dicas de ouro para a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Desvendando o manual: dicas de ouro para a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-o-manual-dicas-de-ouro-para-a-manutencao-de-panelas-de-pressao-eletr.jpg"
+heroImage: "https://images.pexels.com/photos/34132692/pexels-photo-34132692.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "dicas para apartamento pequeno"

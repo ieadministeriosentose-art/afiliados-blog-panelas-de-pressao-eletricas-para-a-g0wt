@@ -2,7 +2,7 @@
 title: "Como fazer a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno sem ocupar sua cozinha"
 description: "Como fazer a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno sem ocupar sua cozinha"
 pubDate: "2026-12-26"
-heroImage: "/images/como-fazer-a-manutencao-de-panelas-de-pressao-eletricas-para-apartamento-pequeno.jpg"
+heroImage: "https://images.pexels.com/photos/32208762/pexels-photo-32208762.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "manutenção em apartamentos pequenos"

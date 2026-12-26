@@ -2,7 +2,7 @@
 title: "Prevenção inteligente: a chave para a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno duradouras"
 description: "Prevenção inteligente: a chave para a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno duradouras"
 pubDate: "2026-12-26"
-heroImage: "/images/prevencao-inteligente-a-chave-para-a-manutencao-de-panelas-de-pressao-eletricas-.jpg"
+heroImage: "https://images.pexels.com/photos/34927389/pexels-photo-34927389.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha compacta"
   - "panelas elétricas"

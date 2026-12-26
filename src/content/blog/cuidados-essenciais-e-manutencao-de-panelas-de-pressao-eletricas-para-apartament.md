@@ -2,7 +2,7 @@
 title: "Cuidados essenciais e manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno para evitar acidentes"
 description: "Cuidados essenciais e manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno para evitar acidentes"
 pubDate: "2026-12-26"
-heroImage: "/images/cuidados-essenciais-e-manutencao-de-panelas-de-pressao-eletricas-para-apartament.jpg"
+heroImage: "https://images.pexels.com/photos/32208762/pexels-photo-32208762.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão"
   - "cozinha pequena"

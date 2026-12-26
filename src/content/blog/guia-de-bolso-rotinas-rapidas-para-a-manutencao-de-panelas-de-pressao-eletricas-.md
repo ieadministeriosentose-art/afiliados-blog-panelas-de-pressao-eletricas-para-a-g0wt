@@ -2,7 +2,7 @@
 title: "Guia de bolso: rotinas rápidas para a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Guia de bolso: rotinas rápidas para a manutenção de Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-bolso-rotinas-rapidas-para-a-manutencao-de-panelas-de-pressao-eletricas-.jpg"
+heroImage: "https://images.pexels.com/photos/788817/pexels-photo-788817.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas-de-pressão-elétricas"
   - "manutenção-dos-eletrodomésticos"
