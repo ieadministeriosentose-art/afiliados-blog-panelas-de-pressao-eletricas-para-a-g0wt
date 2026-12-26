@@ -2,7 +2,7 @@
 title: "Por que sua cozinha compacta precisa de Panelas de Pressão Elétricas para Apartamento Pequeno hoje mesmo"
 description: "Por que sua cozinha compacta precisa de Panelas de Pressão Elétricas para Apartamento Pequeno hoje mesmo"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-sua-cozinha-compacta-precisa-de-panelas-de-pressao-eletricas-para-aparta.jpg"
+heroImage: "https://images.pexels.com/photos/12513494/pexels-photo-12513494.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panela de pressão"
   - "apartamento pequeno"

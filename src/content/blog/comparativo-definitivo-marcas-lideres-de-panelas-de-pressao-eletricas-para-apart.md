@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: Marcas líderes de Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Comparativo definitivo: Marcas líderes de Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-definitivo-marcas-lideres-de-panelas-de-pressao-eletricas-para-apart.jpg"
+heroImage: "https://images.pexels.com/photos/15112756/pexels-photo-15112756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "apartamento pequeno"

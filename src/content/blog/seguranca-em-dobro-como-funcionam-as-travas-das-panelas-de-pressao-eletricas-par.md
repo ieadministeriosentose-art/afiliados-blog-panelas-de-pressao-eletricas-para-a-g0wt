@@ -2,7 +2,7 @@
 title: "Segurança em dobro: Como funcionam as travas das Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Segurança em dobro: Como funcionam as travas das Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/seguranca-em-dobro-como-funcionam-as-travas-das-panelas-de-pressao-eletricas-par.jpg"
+heroImage: "https://images.pexels.com/photos/18071861/pexels-photo-18071861.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "pressão"

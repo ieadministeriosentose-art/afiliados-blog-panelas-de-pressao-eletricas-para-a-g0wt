@@ -2,7 +2,7 @@
 title: "Checklist imperdível antes de comprar Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Checklist imperdível antes de comprar Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-imperdivel-antes-de-comprar-panelas-de-pressao-eletricas-para-apartame.jpg"
+heroImage: "https://images.pexels.com/photos/19599328/pexels-photo-19599328.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas-de-pressão-elétricas"
   - "apartamento-pequeno"

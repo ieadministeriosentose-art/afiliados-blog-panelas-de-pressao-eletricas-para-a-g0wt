@@ -2,7 +2,7 @@
 title: "Como otimizar espaço na pia usando Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Descubra como otimizar o espaço na pia com panelas de pressão elétricas e transformar sua cozinha pequena em um ambiente funcional."
 pubDate: "2026-12-26"
-heroImage: "/images/como-otimizar-espaco-na-pia-usando-panelas-de-pressao-eletricas-para-apartamento.jpg"
+heroImage: "https://images.pexels.com/photos/18071861/pexels-photo-18071861.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "otimização de espaço"

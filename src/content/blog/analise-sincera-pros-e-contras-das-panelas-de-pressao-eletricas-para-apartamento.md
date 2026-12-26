@@ -2,7 +2,7 @@
 title: "Análise sincera: Prós e contras das Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Análise sincera: Prós e contras das Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-sincera-pros-e-contras-das-panelas-de-pressao-eletricas-para-apartamento.jpg"
+heroImage: "https://images.pexels.com/photos/35041642/pexels-photo-35041642.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas Elétricas"
   - "Cozinha Pequena"

@@ -2,7 +2,7 @@
 title: "Testamos as melhores Panelas de Pressão Elétricas para Apartamento Pequeno e o resultado surpreendeu"
 description: "Testamos as melhores Panelas de Pressão Elétricas para Apartamento Pequeno e o resultado surpreendeu"
 pubDate: "2026-12-26"
-heroImage: "/images/testamos-as-melhores-panelas-de-pressao-eletricas-para-apartamento-pequeno-e-o-r.jpg"
+heroImage: "https://images.pexels.com/photos/17043394/pexels-photo-17043394.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas de pressão elétricas"
   - "Cozinha compacta"

@@ -2,7 +2,7 @@
 title: "Aliviando a rotina com o silêncio das Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Aliviando a rotina com o silêncio das Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/aliviando-a-rotina-com-o-silencio-das-panelas-de-pressao-eletricas-para-apartame.jpg"
+heroImage: "https://images.pexels.com/photos/15119073/pexels-photo-15119073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão eletrica"
   - "cozinha silenciosa"

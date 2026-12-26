@@ -2,7 +2,7 @@
 title: "Tudo o que os fabricantes não contam sobre Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Tudo o que os fabricantes não contam sobre Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-os-fabricantes-nao-contam-sobre-panelas-de-pressao-eletricas-para-apa.jpg"
+heroImage: "https://images.pexels.com/photos/10397022/pexels-photo-10397022.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela-de-pressao-eletrica"
   - "cozinha-pequena"

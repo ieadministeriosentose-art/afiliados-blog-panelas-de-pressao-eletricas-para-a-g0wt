@@ -2,7 +2,7 @@
 title: "Receitas rápidas que só Panelas de Pressão Elétricas para Apartamento Pequeno conseguem fazer"
 description: "Receitas rápidas que só Panelas de Pressão Elétricas para Apartamento Pequeno conseguem fazer"
 pubDate: "2026-12-26"
-heroImage: "/images/receitas-rapidas-que-so-panelas-de-pressao-eletricas-para-apartamento-pequeno-co.jpg"
+heroImage: "https://images.pexels.com/photos/20472724/pexels-photo-20472724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panela Elétrica"
   - "Cozinha Pequena"

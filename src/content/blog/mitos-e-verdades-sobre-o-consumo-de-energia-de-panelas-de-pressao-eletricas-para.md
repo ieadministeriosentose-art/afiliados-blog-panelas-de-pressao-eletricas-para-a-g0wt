@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre o consumo de energia de Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Mitos e verdades sobre o consumo de energia de Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-o-consumo-de-energia-de-panelas-de-pressao-eletricas-para.jpg"
+heroImage: "https://images.pexels.com/photos/15112756/pexels-photo-15112756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "economia de energia"

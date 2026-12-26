@@ -2,7 +2,7 @@
 title: "A matemática do espaço: Panelas de Pressão Elétricas para Apartamento Pequeno cabem em qualquer armário?"
 description: "A matemática do espaço: Panelas de Pressão Elétricas para Apartamento Pequeno cabem em qualquer armário?"
 pubDate: "2026-12-26"
-heroImage: "/images/a-matematica-do-espaco-panelas-de-pressao-eletricas-para-apartamento-pequeno-cab.jpg"
+heroImage: "https://images.pexels.com/photos/18071861/pexels-photo-18071861.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "pressão"

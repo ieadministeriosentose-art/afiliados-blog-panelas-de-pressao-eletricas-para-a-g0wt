@@ -2,7 +2,7 @@
 title: "Desvendando o manual oculto das Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Desvendando o manual oculto das Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/desvendando-o-manual-oculto-das-panelas-de-pressao-eletricas-para-apartamento-pe.jpg"
+heroImage: "https://images.pexels.com/photos/89235/pexels-photo-89235.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "desvendando"
   - "manual"

@@ -2,7 +2,7 @@
 title: "Economize gás e espaço com Panelas de Pressão Elétricas para Apartamento Pequeno"
 description: "Economize gás e espaço com Panelas de Pressão Elétricas para Apartamento Pequeno"
 pubDate: "2026-12-26"
-heroImage: "/images/economize-gas-e-espaco-com-panelas-de-pressao-eletricas-para-apartamento-pequeno.jpg"
+heroImage: "https://images.pexels.com/photos/15119073/pexels-photo-15119073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "pressão"
