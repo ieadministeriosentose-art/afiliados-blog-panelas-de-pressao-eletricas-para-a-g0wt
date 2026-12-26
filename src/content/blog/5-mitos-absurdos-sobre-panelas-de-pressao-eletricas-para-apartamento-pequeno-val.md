@@ -2,7 +2,7 @@
 title: "5 mitos absurdos sobre Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena que você ainda acredita"
 description: "5 mitos absurdos sobre Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena que você ainda acredita"
 pubDate: "2026-12-26"
-heroImage: "/images/5-mitos-absurdos-sobre-panelas-de-pressao-eletricas-para-apartamento-pequeno-val.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas-de-pressao-eletricas"
   - "apartamento-pequeno"

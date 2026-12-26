@@ -2,7 +2,7 @@
 title: "Menos fumaça e zero barulho: Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena de verdade?"
 description: "Menos fumaça e zero barulho: Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena de verdade?"
 pubDate: "2026-12-26"
-heroImage: "/images/menos-fumaca-e-zero-barulho-panelas-de-pressao-eletricas-para-apartamento-pequen.jpg"
+heroImage: "https://images.pexels.com/photos/20000977/pexels-photo-20000977.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "cozinha compacta"

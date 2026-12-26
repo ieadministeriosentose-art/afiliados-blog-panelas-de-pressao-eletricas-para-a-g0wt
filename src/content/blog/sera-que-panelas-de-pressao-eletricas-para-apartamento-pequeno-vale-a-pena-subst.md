@@ -2,7 +2,7 @@
 title: "Será que Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena substitui a airfryer e o forno?"
 description: "Será que Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena substitui a airfryer e o forno?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-panelas-de-pressao-eletricas-para-apartamento-pequeno-vale-a-pena-subst.jpg"
+heroImage: "https://images.pexels.com/photos/18071812/pexels-photo-18071812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétricas"
   - "airfryer"

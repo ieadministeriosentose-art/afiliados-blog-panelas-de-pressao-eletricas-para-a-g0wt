@@ -2,7 +2,7 @@
 title: "O segredo de chefs para entender se Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena"
 description: "O segredo de chefs para entender se Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena"
 pubDate: "2026-12-26"
-heroImage: "/images/o-segredo-de-chefs-para-entender-se-panelas-de-pressao-eletricas-para-apartament.jpg"
+heroImage: "https://images.pexels.com/photos/36242484/pexels-photo-36242484.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica pressão"
   - "cozinha apartamento pequeno"

@@ -2,7 +2,7 @@
 title: "Vale cada centavo? Minha experiência com Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena"
 description: "Vale cada centavo? Minha experiência com Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena"
 pubDate: "2026-12-26"
-heroImage: "/images/vale-cada-centavo-minha-experiencia-com-panelas-de-pressao-eletricas-para-aparta.jpg"
+heroImage: "https://images.pexels.com/photos/4044071/pexels-photo-4044071.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "vale"
   - "cada"

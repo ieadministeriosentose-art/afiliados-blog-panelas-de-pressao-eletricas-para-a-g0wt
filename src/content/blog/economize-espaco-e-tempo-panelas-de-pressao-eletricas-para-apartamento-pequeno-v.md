@@ -2,7 +2,7 @@
 title: "Economize espaço e tempo: Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena para você?"
 description: "Economize espaço e tempo: Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena para você?"
 pubDate: "2026-12-26"
-heroImage: "/images/economize-espaco-e-tempo-panelas-de-pressao-eletricas-para-apartamento-pequeno-v.jpg"
+heroImage: "https://images.pexels.com/photos/15112756/pexels-photo-15112756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétricas"
   - "economia de espaço"

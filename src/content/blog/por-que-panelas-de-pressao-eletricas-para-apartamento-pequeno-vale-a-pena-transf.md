@@ -2,7 +2,7 @@
 title: "Por que Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena transformar sua cozinha compacta"
 description: "Por que Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena transformar sua cozinha compacta"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-panelas-de-pressao-eletricas-para-apartamento-pequeno-vale-a-pena-transf.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica pressão"
   - "cozinhar apartamento pequeno"

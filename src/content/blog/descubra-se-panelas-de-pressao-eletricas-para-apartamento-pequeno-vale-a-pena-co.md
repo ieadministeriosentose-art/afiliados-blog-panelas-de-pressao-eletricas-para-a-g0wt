@@ -2,7 +2,7 @@
 title: "Descubra se Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena comparado aos modelos tradicionais"
 description: "Descubra se Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena comparado aos modelos tradicionais"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-se-panelas-de-pressao-eletricas-para-apartamento-pequeno-vale-a-pena-co.jpg"
+heroImage: "https://images.pexels.com/photos/15112756/pexels-photo-15112756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão"
   - "cozinha pequena"

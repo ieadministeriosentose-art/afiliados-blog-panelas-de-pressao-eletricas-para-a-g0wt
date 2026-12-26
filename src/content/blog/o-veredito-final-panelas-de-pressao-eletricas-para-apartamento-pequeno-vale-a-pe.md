@@ -2,7 +2,7 @@
 title: "O veredito final: Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena ou é pura moda?"
 description: "O veredito final: Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena ou é pura moda?"
 pubDate: "2026-12-26"
-heroImage: "/images/o-veredito-final-panelas-de-pressao-eletricas-para-apartamento-pequeno-vale-a-pe.jpg"
+heroImage: "https://images.pexels.com/photos/20472724/pexels-photo-20472724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétricas"
   - "cozinha compacta"

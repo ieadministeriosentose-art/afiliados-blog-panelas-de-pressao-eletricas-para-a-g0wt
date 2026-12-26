@@ -2,7 +2,7 @@
 title: "Avaliação definitiva: Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena para solteiros e casais?"
 description: "Avaliação definitiva: Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena para solteiros e casais?"
 pubDate: "2026-12-26"
-heroImage: "/images/avaliacao-definitiva-panelas-de-pressao-eletricas-para-apartamento-pequeno-vale-.jpg"
+heroImage: "https://images.pexels.com/photos/6284969/pexels-photo-6284969.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "pressão"

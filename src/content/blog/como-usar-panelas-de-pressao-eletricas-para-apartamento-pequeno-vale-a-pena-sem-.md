@@ -2,7 +2,7 @@
 title: "Como usar Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena sem estourar a conta de luz"
 description: "Como usar Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena sem estourar a conta de luz"
 pubDate: "2026-12-26"
-heroImage: "/images/como-usar-panelas-de-pressao-eletricas-para-apartamento-pequeno-vale-a-pena-sem-.jpg"
+heroImage: "https://images.pexels.com/photos/15119073/pexels-photo-15119073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "usar"

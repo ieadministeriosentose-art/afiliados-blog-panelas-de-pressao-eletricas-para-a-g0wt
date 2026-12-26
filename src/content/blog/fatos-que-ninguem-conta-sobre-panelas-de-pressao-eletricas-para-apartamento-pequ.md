@@ -2,7 +2,7 @@
 title: "Fatos que ninguém conta sobre Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena"
 description: "Fatos que ninguém conta sobre Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena"
 pubDate: "2026-12-26"
-heroImage: "/images/fatos-que-ninguem-conta-sobre-panelas-de-pressao-eletricas-para-apartamento-pequ.jpg"
+heroImage: "https://images.pexels.com/photos/15119073/pexels-photo-15119073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica de pressão"
   - "apartamento pequeno"

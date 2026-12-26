@@ -2,7 +2,7 @@
 title: "Testei na prática: Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena em espaços reduzidos?"
 description: "Testei na prática: Panelas de Pressão Elétricas para Apartamento Pequeno vale a pena em espaços reduzidos?"
 pubDate: "2026-12-26"
-heroImage: "/images/testei-na-pratica-panelas-de-pressao-eletricas-para-apartamento-pequeno-vale-a-p.jpg"
+heroImage: "https://images.pexels.com/photos/29414986/pexels-photo-29414986.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas pressão apartamento pequeno"
   - "utensílios culinários modernos"
