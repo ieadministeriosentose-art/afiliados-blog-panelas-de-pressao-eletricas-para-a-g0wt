@@ -2,7 +2,7 @@
 title: "Soluções práticas para Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes que todo morador urbano precisa ler"
 description: "Soluções práticas para Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes que todo morador urbano precisa ler"
 pubDate: "2026-12-26"
-heroImage: "/images/solucoes-praticas-para-panelas-de-pressao-eletricas-para-apartamento-pequeno-duv.jpg"
+heroImage: "https://images.pexels.com/photos/89235/pexels-photo-89235.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panela Elétrica"
   - "Cozinha Urbana"

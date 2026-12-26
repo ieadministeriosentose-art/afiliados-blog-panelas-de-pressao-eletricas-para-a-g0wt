@@ -2,7 +2,7 @@
 title: "O manual definitivo que esclarece Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes de forma simples"
 description: "O manual definitivo que esclarece Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes de forma simples"
 pubDate: "2026-12-26"
-heroImage: "/images/o-manual-definitivo-que-esclarece-panelas-de-pressao-eletricas-para-apartamento-.jpg"
+heroImage: "https://images.pexels.com/photos/35041645/pexels-photo-35041645.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela eletrica"
   - "pressao"

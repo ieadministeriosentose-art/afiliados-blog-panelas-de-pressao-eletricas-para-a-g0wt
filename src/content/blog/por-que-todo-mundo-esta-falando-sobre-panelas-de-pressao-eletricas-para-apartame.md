@@ -2,7 +2,7 @@
 title: "Por que todo mundo está falando sobre Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes hoje?"
 description: "Por que todo mundo está falando sobre Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes hoje?"
 pubDate: "2026-12-26"
-heroImage: "/images/por-que-todo-mundo-esta-falando-sobre-panelas-de-pressao-eletricas-para-apartame.jpg"
+heroImage: "https://images.pexels.com/photos/10988368/pexels-photo-10988368.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica pressão apartamento pequeno"
   - "utensílios de cozinha moderna"

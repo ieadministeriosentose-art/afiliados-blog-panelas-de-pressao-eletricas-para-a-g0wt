@@ -2,7 +2,7 @@
 title: "Descubra se Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes realmente economizam espaço e energia"
 description: "Descubra se Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes realmente economizam espaço e energia"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-se-panelas-de-pressao-eletricas-para-apartamento-pequeno-duvidas-freque.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "pressão"

@@ -2,7 +2,7 @@
 title: "Será que vale a pena? Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes postas à prova na cozinha compacta"
 description: "Será que vale a pena? Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes postas à prova na cozinha compacta"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-vale-a-pena-panelas-de-pressao-eletricas-para-apartamento-pequeno-duvid.jpg"
+heroImage: "https://images.pexels.com/photos/15119073/pexels-photo-15119073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panela Elétrica de Pressão"
   - "Apartamento Pequeno"

@@ -2,7 +2,7 @@
 title: "Tudo o que você ignorava sobre Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes revelado agora"
 description: "Tudo o que você ignorava sobre Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes revelado agora"
 pubDate: "2026-12-26"
-heroImage: "/images/tudo-o-que-voce-ignorava-sobre-panelas-de-pressao-eletricas-para-apartamento-peq.jpg"
+heroImage: "https://images.pexels.com/photos/6936338/pexels-photo-6936338.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela eletrica pressao"
   - "cozinha apartamento pequeno"

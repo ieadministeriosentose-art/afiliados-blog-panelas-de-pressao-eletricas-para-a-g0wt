@@ -2,7 +2,7 @@
 title: "Análise crítica: Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes sob o olhar de quem já testou"
 description: "Análise crítica: Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes sob o olhar de quem já testou"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-critica-panelas-de-pressao-eletricas-para-apartamento-pequeno-duvidas-fr.jpg"
+heroImage: "https://images.pexels.com/photos/34590138/pexels-photo-34590138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panela Elétrica"
   - "Cozinha Pequena"

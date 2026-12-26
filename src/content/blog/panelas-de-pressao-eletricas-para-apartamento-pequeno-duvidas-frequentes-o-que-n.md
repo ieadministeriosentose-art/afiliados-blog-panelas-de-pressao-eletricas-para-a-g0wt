@@ -2,7 +2,7 @@
 title: "Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes: O que ninguém te conta antes de comprar"
 description: "Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes: O que ninguém te conta antes de comprar"
 pubDate: "2026-12-26"
-heroImage: "/images/panelas-de-pressao-eletricas-para-apartamento-pequeno-duvidas-frequentes-o-que-n.jpg"
+heroImage: "https://images.pexels.com/photos/37196707/pexels-photo-37196707.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressao eletrica"
   - "apartamento pequeno"

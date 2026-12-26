@@ -2,7 +2,7 @@
 title: "Entenda de vez Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes sem enrolação técnica"
 description: "Entenda de vez Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes sem enrolação técnica"
 pubDate: "2026-12-26"
-heroImage: "/images/entenda-de-vez-panelas-de-pressao-eletricas-para-apartamento-pequeno-duvidas-fre.jpg"
+heroImage: "https://images.pexels.com/photos/5894555/pexels-photo-5894555.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "cozinha pequena"

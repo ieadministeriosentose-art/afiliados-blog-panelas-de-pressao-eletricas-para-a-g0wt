@@ -2,7 +2,7 @@
 title: "Guia relâmpago para solucionar Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes em minutos"
 description: "Guia relâmpago para solucionar Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes em minutos"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-relampago-para-solucionar-panelas-de-pressao-eletricas-para-apartamento-peq.jpg"
+heroImage: "https://images.pexels.com/photos/7640789/pexels-photo-7640789.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "cozinha pequena"

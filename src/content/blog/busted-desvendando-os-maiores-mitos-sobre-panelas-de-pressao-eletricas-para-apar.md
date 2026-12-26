@@ -2,7 +2,7 @@
 title: "Busted: Desvendando os maiores mitos sobre Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes"
 description: "Busted: Desvendando os maiores mitos sobre Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes"
 pubDate: "2026-12-26"
-heroImage: "/images/busted-desvendando-os-maiores-mitos-sobre-panelas-de-pressao-eletricas-para-apar.jpg"
+heroImage: "https://images.pexels.com/photos/7640490/pexels-photo-7640490.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "cozinha prática"

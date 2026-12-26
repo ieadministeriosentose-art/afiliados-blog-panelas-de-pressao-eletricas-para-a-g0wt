@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes frente a frente com modelos tradicionais"
 description: "Comparativo definitivo: Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes frente a frente com modelos tradicionais"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-definitivo-panelas-de-pressao-eletricas-para-apartamento-pequeno-duv.jpg"
+heroImage: "https://images.pexels.com/photos/19781592/pexels-photo-19781592.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica para apartamento pequeno"
   - "comparação panelas pressão tradicionais e modernas"

@@ -2,7 +2,7 @@
 title: "Será perigoso? Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes e a segurança em kitnets"
 description: "Será perigoso? Panelas de Pressão Elétricas para Apartamento Pequeno dúvidas frequentes e a segurança em kitnets"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-perigoso-panelas-de-pressao-eletricas-para-apartamento-pequeno-duvidas-freq.jpg"
+heroImage: "https://images.pexels.com/photos/37428839/pexels-photo-37428839.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica pressão"
   - "segurança cozinhar apartamento pequeno"
