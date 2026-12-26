@@ -2,7 +2,7 @@
 title: "Como salvar seu jantar fugindo de Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns."
 description: "Como salvar seu jantar fugindo de Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns."
 pubDate: "2026-12-26"
-heroImage: "/images/como-salvar-seu-jantar-fugindo-de-panelas-de-pressao-eletricas-para-apartamento-.jpg"
+heroImage: "https://images.pexels.com/photos/35041655/pexels-photo-35041655.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétrica"
   - "cozinha pequena"

@@ -2,7 +2,7 @@
 title: "Descubra os Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns que estragam suas receitas."
 description: "Descubra os Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns que estragam suas receitas."
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-os-panelas-de-pressao-eletricas-para-apartamento-pequeno-erros-comuns-q.jpg"
+heroImage: "https://images.pexels.com/photos/15112756/pexels-photo-15112756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétricas"
   - "cozinha para apartamentos pequenos"

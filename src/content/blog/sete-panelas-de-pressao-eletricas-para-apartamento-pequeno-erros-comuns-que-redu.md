@@ -2,7 +2,7 @@
 title: "Sete Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns que reduzem a vida útil do aparelho."
 description: "Sete Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns que reduzem a vida útil do aparelho."
 pubDate: "2026-12-26"
-heroImage: "/images/sete-panelas-de-pressao-eletricas-para-apartamento-pequeno-erros-comuns-que-redu.jpg"
+heroImage: "https://images.pexels.com/photos/35290678/pexels-photo-35290678.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha prática"
   - "dicas de segurança"

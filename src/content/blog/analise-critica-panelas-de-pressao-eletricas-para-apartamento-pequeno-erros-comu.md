@@ -2,7 +2,7 @@
 title: "Análise crítica: Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns de segurança."
 description: "Análise crítica: Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns de segurança."
 pubDate: "2026-12-26"
-heroImage: "/images/analise-critica-panelas-de-pressao-eletricas-para-apartamento-pequeno-erros-comu.jpg"
+heroImage: "https://images.pexels.com/photos/35041642/pexels-photo-35041642.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "segurança na cozinha"

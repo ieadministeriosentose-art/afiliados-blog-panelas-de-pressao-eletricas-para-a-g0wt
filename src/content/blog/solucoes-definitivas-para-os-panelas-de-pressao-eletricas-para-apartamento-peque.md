@@ -2,7 +2,7 @@
 title: "Soluções definitivas para os Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns de vedação."
 description: "Soluções definitivas para os Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns de vedação."
 pubDate: "2026-12-26"
-heroImage: "/images/solucoes-definitivas-para-os-panelas-de-pressao-eletricas-para-apartamento-peque.jpg"
+heroImage: "https://images.pexels.com/photos/15119073/pexels-photo-15119073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressao eletrica"
   - "cozinha pequena"

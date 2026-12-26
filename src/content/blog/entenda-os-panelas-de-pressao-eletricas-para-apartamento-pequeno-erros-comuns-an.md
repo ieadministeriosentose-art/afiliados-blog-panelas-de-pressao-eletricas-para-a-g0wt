@@ -2,7 +2,7 @@
 title: "Entenda os Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns antes de finalizar sua compra."
 description: "Entenda os Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns antes de finalizar sua compra."
 pubDate: "2026-12-26"
-heroImage: "/images/entenda-os-panelas-de-pressao-eletricas-para-apartamento-pequeno-erros-comuns-an.jpg"
+heroImage: "https://images.pexels.com/photos/6624291/pexels-photo-6624291.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "apartamento pequeno"

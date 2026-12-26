@@ -2,7 +2,7 @@
 title: "Erros comuns ao escolher Panelas de Pressão Elétricas para Apartamento Pequeno que ninguém te conta."
 description: "Erros comuns ao escolher Panelas de Pressão Elétricas para Apartamento Pequeno que ninguém te conta."
 pubDate: "2026-12-26"
-heroImage: "/images/erros-comuns-ao-escolher-panelas-de-pressao-eletricas-para-apartamento-pequeno-q.jpg"
+heroImage: "https://images.pexels.com/photos/37196707/pexels-photo-37196707.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "cozinha pequena"

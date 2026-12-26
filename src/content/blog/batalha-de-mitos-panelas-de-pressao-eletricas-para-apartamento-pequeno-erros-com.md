@@ -2,7 +2,7 @@
 title: "Batalha de mitos: Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns no dia a dia."
 description: "Batalha de mitos: Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns no dia a dia."
 pubDate: "2026-12-26"
-heroImage: "/images/batalha-de-mitos-panelas-de-pressao-eletricas-para-apartamento-pequeno-erros-com.jpg"
+heroImage: "https://images.pexels.com/photos/15119073/pexels-photo-15119073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panela Elétrica de Pressão"
   - "Cozinha para Apartamento Pequeno"

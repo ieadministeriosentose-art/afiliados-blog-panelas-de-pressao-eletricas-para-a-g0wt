@@ -2,7 +2,7 @@
 title: "Cuidado! Os piores Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns na hora do preparo."
 description: "Cuidado! Os piores Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns na hora do preparo."
 pubDate: "2026-12-26"
-heroImage: "/images/cuidado-os-piores-panelas-de-pressao-eletricas-para-apartamento-pequeno-erros-co.jpg"
+heroImage: "https://images.pexels.com/photos/37428839/pexels-photo-37428839.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "cozinha pequena"

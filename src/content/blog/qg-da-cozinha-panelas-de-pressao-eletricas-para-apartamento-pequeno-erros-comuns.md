@@ -2,7 +2,7 @@
 title: "QG da Cozinha: Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns na rede elétrica."
 description: "QG da Cozinha: Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns na rede elétrica."
 pubDate: "2026-12-26"
-heroImage: "/images/qg-da-cozinha-panelas-de-pressao-eletricas-para-apartamento-pequeno-erros-comuns.jpg"
+heroImage: "https://images.pexels.com/photos/5825364/pexels-photo-5825364.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "dicas de segurança"

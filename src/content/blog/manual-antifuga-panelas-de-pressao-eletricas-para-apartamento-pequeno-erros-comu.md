@@ -2,7 +2,7 @@
 title: "Manual antifuga: Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns que geram fumaça e cheiro."
 description: "Manual antifuga: Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns que geram fumaça e cheiro."
 pubDate: "2026-12-26"
-heroImage: "/images/manual-antifuga-panelas-de-pressao-eletricas-para-apartamento-pequeno-erros-comu.jpg"
+heroImage: "https://images.pexels.com/photos/37100619/pexels-photo-37100619.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela-de-pressão-elétrica-apartamento-pequeno"
   - "erro-comum-panela-depressão"

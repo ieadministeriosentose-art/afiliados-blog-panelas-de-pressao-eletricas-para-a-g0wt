@@ -2,7 +2,7 @@
 title: "Testei modelos e listei os Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns de uso."
 description: "Testei modelos e listei os Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns de uso."
 pubDate: "2026-12-26"
-heroImage: "/images/testei-modelos-e-listei-os-panelas-de-pressao-eletricas-para-apartamento-pequeno.jpg"
+heroImage: "https://images.pexels.com/photos/6050290/pexels-photo-6050290.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "cozinha pequena"

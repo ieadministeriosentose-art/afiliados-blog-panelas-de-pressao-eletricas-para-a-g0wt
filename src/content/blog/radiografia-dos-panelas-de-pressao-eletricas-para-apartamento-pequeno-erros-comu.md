@@ -2,7 +2,7 @@
 title: "Radiografia dos Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns que desperdiçam espaço."
 description: "Radiografia dos Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns que desperdiçam espaço."
 pubDate: "2026-12-26"
-heroImage: "/images/radiografia-dos-panelas-de-pressao-eletricas-para-apartamento-pequeno-erros-comu.jpg"
+heroImage: "https://images.pexels.com/photos/8466648/pexels-photo-8466648.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha pequena"
   - "espaço reduzido"

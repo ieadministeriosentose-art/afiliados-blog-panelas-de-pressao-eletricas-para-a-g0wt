@@ -2,7 +2,7 @@
 title: "Checklist urgente: Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns que você precisa corrigir."
 description: "Checklist urgente: Panelas de Pressão Elétricas para Apartamento Pequeno erros comuns que você precisa corrigir."
 pubDate: "2026-12-26"
-heroImage: "/images/checklist-urgente-panelas-de-pressao-eletricas-para-apartamento-pequeno-erros-co.jpg"
+heroImage: "https://images.pexels.com/photos/7801316/pexels-photo-7801316.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas elétricas de pressão"
   - "cozinha em apartamento pequeno"
