@@ -2,7 +2,7 @@
 title: "Panela de Pressão Elétrica para Apartamento Pequeno guia de compra: por que este modelo mudou minha rotina"
 description: "Descubra por que adotar uma panela elétrica de pressão pode transformar sua rotina culinária em apartamentos pequenos. Escolha a melhor opção entre as muitas disponíveis no mercado com este guia detalhado."
 pubDate: "2026-12-26"
-heroImage: "/images/panela-de-pressao-eletrica-para-apartamento-pequeno-guia-de-compra-por-que-este-.jpg"
+heroImage: "https://images.pexels.com/photos/29404594/pexels-photo-29404594.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha compacta"
   - "eletrônicos para cozinhar"

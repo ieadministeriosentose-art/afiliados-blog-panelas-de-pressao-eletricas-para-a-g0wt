@@ -2,7 +2,7 @@
 title: "Como escolher a melhor Panela de Pressão Elétrica para Apartamento Pequeno guia de compra sem errar"
 description: "Como escolher a melhor Panela de Pressão Elétrica para Apartamento Pequeno guia de compra sem errar"
 pubDate: "2026-12-26"
-heroImage: "/images/como-escolher-a-melhor-panela-de-pressao-eletrica-para-apartamento-pequeno-guia-.jpg"
+heroImage: "https://images.pexels.com/photos/89235/pexels-photo-89235.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela-de-pressao-eletrica"
   - "cozinha-pequena"

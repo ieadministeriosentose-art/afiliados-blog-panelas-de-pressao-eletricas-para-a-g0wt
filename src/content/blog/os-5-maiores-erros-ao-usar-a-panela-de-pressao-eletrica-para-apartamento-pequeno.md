@@ -2,7 +2,7 @@
 title: "Os 5 maiores erros ao usar a Panela de Pressão Elétrica para Apartamento Pequeno guia de compra"
 description: "Descubra os principais erros ao utilizar panela de pressão elétrica em apartamentos pequenos e saiba como evitar problemas na hora da compra."
 pubDate: "2026-12-26"
-heroImage: "/images/os-5-maiores-erros-ao-usar-a-panela-de-pressao-eletrica-para-apartamento-pequeno.jpg"
+heroImage: "https://images.pexels.com/photos/15112756/pexels-photo-15112756.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "apartamento pequeno"

@@ -2,7 +2,7 @@
 title: "Guia definitivo de Panela de Pressão Elétrica para Apartamento Pequeno guia de compra para cozinhas compactas"
 description: "Guia definitivo de Panela de Pressão Elétrica para Apartamento Pequeno guia de compra para cozinhas compactas"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-definitivo-de-panela-de-pressao-eletrica-para-apartamento-pequeno-guia-de-c.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
 ---

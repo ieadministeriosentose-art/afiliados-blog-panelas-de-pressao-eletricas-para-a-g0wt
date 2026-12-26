@@ -2,7 +2,7 @@
 title: "Descubra os segredos por trás da Panela de Pressão Elétrica para Apartamento Pequeno guia de compra definitiva"
 description: "Descubra os segredos por trás da panela de pressão elétrica ideal para apartamentos pequenos e economize tempo na cozinha."
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-os-segredos-por-tras-da-panela-de-pressao-eletrica-para-apartamento-peq.jpg"
+heroImage: "https://images.pexels.com/photos/19781592/pexels-photo-19781592.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "dicas de cozinha"

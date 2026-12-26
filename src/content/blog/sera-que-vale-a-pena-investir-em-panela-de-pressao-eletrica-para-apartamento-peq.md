@@ -2,7 +2,7 @@
 title: "Será que vale a pena investir em Panela de Pressão Elétrica para Apartamento Pequeno guia de compra hoje?"
 description: "Será que vale a pena investir em Panela de Pressão Elétrica para Apartamento Pequeno guia de compra hoje?"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-vale-a-pena-investir-em-panela-de-pressao-eletrica-para-apartamento-peq.jpg"
+heroImage: "https://images.pexels.com/photos/41474545/pexels-photo-41474545.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "pressão elétrica"
