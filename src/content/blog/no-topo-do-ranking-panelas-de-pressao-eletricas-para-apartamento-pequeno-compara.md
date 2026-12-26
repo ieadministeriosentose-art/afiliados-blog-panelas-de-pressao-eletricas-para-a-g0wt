@@ -2,7 +2,7 @@
 title: "No topo do ranking: Panelas de Pressão Elétricas para Apartamento Pequeno comparativos frente a frente no quesito espaço"
 description: "No topo do ranking: Panelas de Pressão Elétricas para Apartamento Pequeno comparativos frente a frente no quesito espaço"
 pubDate: "2026-12-26"
-heroImage: "/images/no-topo-do-ranking-panelas-de-pressao-eletricas-para-apartamento-pequeno-compara.jpg"
+heroImage: "https://images.pexels.com/photos/29414987/pexels-photo-29414987.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas de pressão elétricas"
   - "Cozinha pequena"

@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: testando Panelas de Pressão Elétricas para Apartamento Pequeno comparativos com foco em silêncio e eficiência"
 description: "Comparativo definitivo: testando Panelas de Pressão Elétricas para Apartamento Pequeno comparativos com foco em silêncio e eficiência"
 pubDate: "2026-12-26"
-heroImage: "/images/comparativo-definitivo-testando-panelas-de-pressao-eletricas-para-apartamento-pe.jpg"
+heroImage: "https://images.pexels.com/photos/18071859/pexels-photo-18071859.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica pressão"
   - "cozinhar apartamento pequeno"

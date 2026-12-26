@@ -2,7 +2,7 @@
 title: "Análise técnica: Panelas de Pressão Elétricas para Apartamento Pequeno comparativos que reduzem o consumo de energia"
 description: "Análise técnica: Panelas de Pressão Elétricas para Apartamento Pequeno comparativos que reduzem o consumo de energia"
 pubDate: "2026-12-26"
-heroImage: "/images/analise-tecnica-panelas-de-pressao-eletricas-para-apartamento-pequeno-comparativ.jpg"
+heroImage: "https://images.pexels.com/photos/39057090/pexels-photo-39057090.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas de pressão"
   - "apartamentos pequenos"

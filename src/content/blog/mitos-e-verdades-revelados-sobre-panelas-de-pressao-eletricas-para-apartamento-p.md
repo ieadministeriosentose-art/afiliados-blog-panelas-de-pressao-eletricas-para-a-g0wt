@@ -2,7 +2,7 @@
 title: "Mitos e verdades revelados sobre Panelas de Pressão Elétricas para Apartamento Pequeno comparativos em ambientes confinados"
 description: "Mitos e verdades revelados sobre Panelas de Pressão Elétricas para Apartamento Pequeno comparativos em ambientes confinados"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-revelados-sobre-panelas-de-pressao-eletricas-para-apartamento-p.jpg"
+heroImage: "https://images.pexels.com/photos/18071861/pexels-photo-18071861.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas-de-pressão-elétrica"
   - "cozinhar-em-apartamentos-pequenos"

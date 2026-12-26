@@ -2,7 +2,7 @@
 title: "Descubra qual das Panelas de Pressão Elétricas para Apartamento Pequeno comparativos entrega mais segurança na sua cozinha compacta"
 description: "Descubra qual das Panelas de Pressão Elétricas para Apartamento Pequeno comparativos entrega mais segurança na sua cozinha compacta"
 pubDate: "2026-12-26"
-heroImage: "/images/descubra-qual-das-panelas-de-pressao-eletricas-para-apartamento-pequeno-comparat.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela eletrica"
   - "pressao"

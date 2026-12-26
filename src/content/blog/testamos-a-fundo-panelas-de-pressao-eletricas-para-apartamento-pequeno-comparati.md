@@ -2,7 +2,7 @@
 title: "Testamos a fundo: Panelas de Pressão Elétricas para Apartamento Pequeno comparativos que cabem em qualquer armário"
 description: "Testamos a fundo: Panelas de Pressão Elétricas para Apartamento Pequeno comparativos que cabem em qualquer armário"
 pubDate: "2026-12-26"
-heroImage: "/images/testamos-a-fundo-panelas-de-pressao-eletricas-para-apartamento-pequeno-comparati.jpg"
+heroImage: "https://images.pexels.com/photos/36662633/pexels-photo-36662633.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "testamos"
   - "fundo"

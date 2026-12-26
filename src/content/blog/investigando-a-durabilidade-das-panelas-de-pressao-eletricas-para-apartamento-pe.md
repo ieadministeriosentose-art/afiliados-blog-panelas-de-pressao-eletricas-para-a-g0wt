@@ -2,7 +2,7 @@
 title: "Investigando a durabilidade das Panelas de Pressão Elétricas para Apartamento Pequeno comparativos em testes de estresse"
 description: "Investigando a durabilidade das Panelas de Pressão Elétricas para Apartamento Pequeno comparativos em testes de estresse"
 pubDate: "2026-12-26"
-heroImage: "/images/investigando-a-durabilidade-das-panelas-de-pressao-eletricas-para-apartamento-pe.jpg"
+heroImage: "https://images.pexels.com/photos/18071812/pexels-photo-18071812.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas Elétricas"
   - "Tramontina 180ml"

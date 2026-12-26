@@ -2,7 +2,7 @@
 title: "Homologação e testes reais com Panelas de Pressão Elétricas para Apartamento Pequeno comparativos para cozinhas reduziais"
 description: "Homologação e testes reais com Panelas de Pressão Elétricas para Apartamento Pequeno comparativos para cozinhas reduziais"
 pubDate: "2026-12-26"
-heroImage: "/images/homologacao-e-testes-reais-com-panelas-de-pressao-eletricas-para-apartamento-peq.jpg"
+heroImage: "https://images.pexels.com/photos/37428839/pexels-photo-37428839.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica pressão"
   - "cozinha pequena"

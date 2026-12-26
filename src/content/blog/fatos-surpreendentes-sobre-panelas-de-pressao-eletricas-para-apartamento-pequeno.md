@@ -2,7 +2,7 @@
 title: "Fatos surpreendentes sobre Panelas de Pressão Elétricas para Apartamento Pequeno comparativos que os fabricantes não divulgam"
 description: "Fatos surpreendentes sobre Panelas de Pressão Elétricas para Apartamento Pequeno comparativos que os fabricantes não divulgam"
 pubDate: "2026-12-26"
-heroImage: "/images/fatos-surpreendentes-sobre-panelas-de-pressao-eletricas-para-apartamento-pequeno.jpg"
+heroImage: "https://images.pexels.com/photos/4993062/pexels-photo-4993062.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "cozinhar em apartamento pequeno"

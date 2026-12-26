@@ -2,7 +2,7 @@
 title: "Soluções inteligentes para cozinhas compactas usando Panelas de Pressão Elétricas para Apartamento Pequeno comparativos"
 description: "Soluções inteligentes para cozinhas compactas usando Panelas de Pressão Elétricas para Apartamento Pequeno comparativos"
 pubDate: "2026-12-26"
-heroImage: "/images/solucoes-inteligentes-para-cozinhas-compactas-usando-panelas-de-pressao-eletrica.jpg"
+heroImage: "https://images.pexels.com/photos/31782404/pexels-photo-31782404.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha pequena"
   - "panela de pressão elétrica"

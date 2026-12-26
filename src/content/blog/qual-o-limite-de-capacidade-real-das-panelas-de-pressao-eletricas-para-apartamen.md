@@ -2,7 +2,7 @@
 title: "Qual o limite de capacidade real das Panelas de Pressão Elétricas para Apartamento Pequeno comparativos em comparativos?"
 description: "Qual o limite de capacidade real das Panelas de Pressão Elétricas para Apartamento Pequeno comparativos em comparativos?"
 pubDate: "2026-12-26"
-heroImage: "/images/qual-o-limite-de-capacidade-real-das-panelas-de-pressao-eletricas-para-apartamen.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão elétrica"
   - "dicas de compra"
