@@ -2,7 +2,7 @@
 title: "Radiografia completa das Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas mais vendidas"
 description: "Radiografia completa das Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas mais vendidas"
 pubDate: "2026-12-26"
-heroImage: "/images/radiografia-completa-das-panelas-de-pressao-eletricas-para-apartamento-pequeno-m.jpg"
+heroImage: "https://images.pexels.com/photos/6050262/pexels-photo-6050262.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica pressão"
   - "aparelhos cozinha pequena"

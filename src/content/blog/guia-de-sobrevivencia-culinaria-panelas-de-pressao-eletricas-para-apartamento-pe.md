@@ -2,7 +2,7 @@
 title: "Guia de sobrevivência culinária: Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas em teste"
 description: "Guia de sobrevivência culinária: Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas em teste"
 pubDate: "2026-12-26"
-heroImage: "/images/guia-de-sobrevivencia-culinaria-panelas-de-pressao-eletricas-para-apartamento-pe.jpg"
+heroImage: "https://images.pexels.com/photos/41793458/pexels-photo-41793458.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas"
   - "culinária moderna"

@@ -2,7 +2,7 @@
 title: "Testei pessoalmente as Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas e o resultado surpreendeu"
 description: "Testei pessoalmente as Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas e o resultado surpreendeu"
 pubDate: "2026-12-26"
-heroImage: "/images/testei-pessoalmente-as-panelas-de-pressao-eletricas-para-apartamento-pequeno-mel.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela de pressão eletrica"
   - "utensílios cozinha pequena"

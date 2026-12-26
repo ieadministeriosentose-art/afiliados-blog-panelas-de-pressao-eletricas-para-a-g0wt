@@ -2,7 +2,7 @@
 title: "Avaliação realista: Prós e contras das Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas"
 description: "Avaliação realista: Prós e contras das Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas"
 pubDate: "2026-12-26"
-heroImage: "/images/avaliacao-realista-pros-e-contras-das-panelas-de-pressao-eletricas-para-apartame.jpg"
+heroImage: "https://images.pexels.com/photos/15119073/pexels-photo-15119073.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas Elétricas"
   - "Cozinha Pequena"

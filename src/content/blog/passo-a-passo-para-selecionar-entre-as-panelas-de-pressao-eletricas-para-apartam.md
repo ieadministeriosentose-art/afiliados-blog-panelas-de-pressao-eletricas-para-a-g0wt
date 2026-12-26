@@ -2,7 +2,7 @@
 title: "Passo a passo para selecionar entre as Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas"
 description: "Passo a passo para selecionar entre as Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas"
 pubDate: "2026-12-26"
-heroImage: "/images/passo-a-passo-para-selecionar-entre-as-panelas-de-pressao-eletricas-para-apartam.jpg"
+heroImage: "https://images.pexels.com/photos/36393932/pexels-photo-36393932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas de Pressão Elétricas"
   - "Cozinha Pequena"

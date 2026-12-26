@@ -2,7 +2,7 @@
 title: "Investigamos a fundo as Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas para cozinhas compactas"
 description: "Investigamos a fundo as Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas para cozinhas compactas"
 pubDate: "2026-12-26"
-heroImage: "/images/investigamos-a-fundo-as-panelas-de-pressao-eletricas-para-apartamento-pequeno-me.jpg"
+heroImage: "https://images.pexels.com/photos/20472724/pexels-photo-20472724.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "apartamentos pequenos"

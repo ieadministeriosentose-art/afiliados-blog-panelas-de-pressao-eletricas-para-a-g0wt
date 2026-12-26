@@ -2,7 +2,7 @@
 title: "Segredos de chef para escolher entre as Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas"
 description: "Segredos de chef para escolher entre as Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas"
 pubDate: "2026-12-26"
-heroImage: "/images/segredos-de-chef-para-escolher-entre-as-panelas-de-pressao-eletricas-para-aparta.jpg"
+heroImage: "https://images.pexels.com/photos/6249031/pexels-photo-6249031.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Panelas de Pressão Elétricas"
   - "Cozinha Pequena"

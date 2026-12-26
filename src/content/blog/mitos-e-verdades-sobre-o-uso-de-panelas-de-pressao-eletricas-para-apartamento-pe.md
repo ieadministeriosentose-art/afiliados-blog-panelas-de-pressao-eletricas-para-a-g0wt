@@ -2,7 +2,7 @@
 title: "Mitos e verdades sobre o uso de Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas"
 description: "Mitos e verdades sobre o uso de Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas"
 pubDate: "2026-12-26"
-heroImage: "/images/mitos-e-verdades-sobre-o-uso-de-panelas-de-pressao-eletricas-para-apartamento-pe.jpg"
+heroImage: "https://images.pexels.com/photos/29414987/pexels-photo-29414987.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas de pressão"
   - "melhores marcas"

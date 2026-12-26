@@ -2,7 +2,7 @@
 title: "Como otimizar sua bancada minúscula usando Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas"
 description: "Como otimizar sua bancada minúscula usando Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas"
 pubDate: "2026-12-26"
-heroImage: "/images/como-otimizar-sua-bancada-minuscula-usando-panelas-de-pressao-eletricas-para-apa.jpg"
+heroImage: "https://images.pexels.com/photos/30537146/pexels-photo-30537146.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas elétricas pressão"
   - "kitchen gadgets"

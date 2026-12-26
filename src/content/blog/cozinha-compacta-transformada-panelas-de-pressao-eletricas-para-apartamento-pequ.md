@@ -2,7 +2,7 @@
 title: "Cozinha compacta transformada: Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas que testei e aprovei"
 description: "Cozinha compacta transformada: Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas que testei e aprovei"
 pubDate: "2026-12-26"
-heroImage: "/images/cozinha-compacta-transformada-panelas-de-pressao-eletricas-para-apartamento-pequ.jpg"
+heroImage: "https://images.pexels.com/photos/19857267/pexels-photo-19857267.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "cozinha compacta"
   - "panelas de pressão elétrica"

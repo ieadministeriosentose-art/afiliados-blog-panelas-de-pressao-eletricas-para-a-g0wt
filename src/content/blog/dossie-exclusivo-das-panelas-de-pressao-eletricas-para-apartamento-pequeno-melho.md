@@ -2,7 +2,7 @@
 title: "Dossiê exclusivo das Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas que cabem em qualquer lugar"
 description: "Dossiê exclusivo das Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas que cabem em qualquer lugar"
 pubDate: "2026-12-26"
-heroImage: "/images/dossie-exclusivo-das-panelas-de-pressao-eletricas-para-apartamento-pequeno-melho.jpg"
+heroImage: "https://images.pexels.com/photos/34005916/pexels-photo-34005916.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panela elétrica"
   - "cozinha compacta"

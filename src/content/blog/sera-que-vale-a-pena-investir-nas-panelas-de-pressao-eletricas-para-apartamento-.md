@@ -2,7 +2,7 @@
 title: "Será que vale a pena investir nas Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas? Revelamos tudo"
 description: "Será que vale a pena investir nas Panelas de Pressão Elétricas para Apartamento Pequeno melhores marcas? Revelamos tudo"
 pubDate: "2026-12-26"
-heroImage: "/images/sera-que-vale-a-pena-investir-nas-panelas-de-pressao-eletricas-para-apartamento-.jpg"
+heroImage: "https://images.pexels.com/photos/18303026/pexels-photo-18303026.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panelas de pressão elétricas"
   - "cozinha em apartamentos pequenos"
